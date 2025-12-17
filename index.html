@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 25</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    /* Estilo atualizado para o botão de áudio */
+    .audio-link {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      text-decoration: none;
+      font-size: 1.3em;
+      display: inline-block;
+      margin-top: 5px;
+      color: #CD212A;
+      transition: transform 0.2s;
+    }
+    .audio-link:hover {
+        transform: scale(1.2);
+    }
+    .audio-link:focus {
+        outline: none;
+    }
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+    }
+    .gabarito-section {
+        background-color: #fff8e1;
+        border: 1px solid #ffecb3;
+        padding: 20px;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📘 Aula 25: Cuidando do Jardim e da Casa 🇮🇹<br>(Prendersi Cura del Giardino e della Casa)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Ciao!</em> Bem-vindo(a) à aula 25. Hoje vamos colocar a mão na massa com as tarefas de casa e do jardim. Dar instruções, pedir para alguém fazer algo ou explicar um procedimento são ações muito comuns no dia a dia. Para isso, vamos aprofundar nosso conhecimento do modo Imperativo, aprendendo a usá-lo com os <strong>pronomes</strong>. Você descobrirá como a posição dos pronomes muda entre uma ordem afirmativa ("Faça isso!") e uma ordem negativa ("Não faça isso!"). Dominar esta estrutura é um passo crucial para dar instruções de forma natural e fluida, como um nativo. <em>Allora, rimbocchiamoci le maniche e iniziamo!</em> (Então, vamos arregaçar as mangas e começar!)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: Tarefas Domésticas e Jardinagem</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>Le pulizie</strong> <button class="audio-link" onclick="playAudio('Le pulizie')">🔊</button></td>
+    <td>A limpeza<br><span class="ipa">/le pu.litˈtsi.e/</span><br><span class="pronuncia-guia">(Le pu-li-TSÍ-e)</span></td>
+    <td><strong>Il giardino</strong> <button class="audio-link" onclick="playAudio('Il giardino')">🔊</button></td>
+    <td>O jardim<br><span class="ipa">/il dʒarˈdi.no/</span><br><span class="pronuncia-guia">(Il djar-DÍ-no)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Pulire</strong> <button class="audio-link" onclick="playAudio('Pulire')">🔊</button></td>
+    <td>Limpar<br><span class="ipa">/puˈli.re/</span><br><span class="pronuncia-guia">(Pu-LÍ-re)</span></td>
+    <td><strong>La pianta</strong> <button class="audio-link" onclick="playAudio('La pianta')">🔊</button></td>
+    <td>A planta<br><span class="ipa">/la ˈpjan.ta/</span><br><span class="pronuncia-guia">(La PIÁN-ta)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Spazzare</strong> <button class="audio-link" onclick="playAudio('Spazzare')">🔊</button></td>
+    <td>Varrer<br><span class="ipa">/spatˈtsa.re/</span><br><span class="pronuncia-guia">(Spa-TSÁ-re)</span></td>
+    <td><strong>Il fiore</strong> <button class="audio-link" onclick="playAudio('Il fiore')">🔊</button></td>
+    <td>A flor<br><span class="ipa">/il ˈfjo.re/</span><br><span class="pronuncia-guia">(Il FIÔ-re)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Lavare i piatti</strong> <button class="audio-link" onclick="playAudio('Lavare i piatti')">🔊</button></td>
+    <td>Lavar a louça<br><span class="ipa">/laˈva.re i ˈpjat.ti/</span><br><span class="pronuncia-guia">(La-VÁ-re i PIÁT-ti)</span></td>
+    <td><strong>L'erba</strong> <button class="audio-link" onclick="playAudio('L\'erba')">🔊</button></td>
+    <td>A grama<br><span class="ipa">/ˈlɛr.ba/</span><br><span class="pronuncia-guia">(LÉR-ba)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Fare il bucato</strong> <button class="audio-link" onclick="playAudio('Fare il bucato')">🔊</button></td>
+    <td>Lavar a roupa<br><span class="ipa">/ˈfa.re il buˈka.to/</span><br><span class="pronuncia-guia">(FÁ-re il bu-CÁ-to)</span></td>
+    <td><strong>Innaffiare</strong> <button class="audio-link" onclick="playAudio('Innaffiare')">🔊</button></td>
+    <td>Regar<br><span class="ipa">/in.nafˈfja.re/</span><br><span class="pronuncia-guia">(In-naf-FIÁ-re)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Stirare</strong> <button class="audio-link" onclick="playAudio('Stirare')">🔊</button></td>
+    <td>Passar roupa<br><span class="ipa">/stiˈra.re/</span><br><span class="pronuncia-guia">(Sti-RÁ-re)</span></td>
+    <td><strong>Potare</strong> <button class="audio-link" onclick="playAudio('Potare')">🔊</button></td>
+    <td>Podar<br><span class="ipa">/poˈta.re/</span><br><span class="pronuncia-guia">(Po-TÁ-re)</span></td>
+  </tr>
+   <tr>
+    <td><strong>La polvere</strong> <button class="audio-link" onclick="playAudio('La polvere')">🔊</button></td>
+    <td>O pó, a poeira<br><span class="ipa">/la ˈpol.ve.re/</span><br><span class="pronuncia-guia">(La PÓL-ve-re)</span></td>
+    <td><strong>Il vaso</strong> <button class="audio-link" onclick="playAudio('Il vaso')">🔊</button></td>
+    <td>O vaso<br><span class="ipa">/il ˈva.zo/</span><br><span class="pronuncia-guia">(Il VÁ-zo)</span></td>
+  </tr>
+   <tr>
+    <td><strong>La spazzatura</strong> <button class="audio-link" onclick="playAudio('La spazzatura')">🔊</button></td>
+    <td>O lixo<br><span class="ipa">/la spat.tsaˈtu.ra/</span><br><span class="pronuncia-guia">(La spa-tsa-TÚ-ra)</span></td>
+    <td><strong>I guanti</strong> <button class="audio-link" onclick="playAudio('I guanti')">🔊</button></td>
+    <td>As luvas<br><span class="ipa">/i ˈɡwan.ti/</span><br><span class="pronuncia-guia">(I GUÁN-ti)</span></td>
+  </tr>
+    <tr>
+    <td><strong>L'aspirapolvere</strong> <button class="audio-link" onclick="playAudio('L\'aspirapolvere')">🔊</button></td>
+    <td>O aspirador de pó<br><span class="ipa">/la.spi.raˈpol.ve.re/</span><br><span class="pronuncia-guia">(Las-pi-ra-PÓL-ve-re)</span></td>
+    <td><strong>Gli attrezzi</strong> <button class="audio-link" onclick="playAudio('Gli attrezzi')">🔊</button></td>
+    <td>As ferramentas<br><span class="ipa">/ʎi atˈtret.tsi/</span><br><span class="pronuncia-guia">(Lhi at-TRÉT-tsi)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Il detersivo</strong> <button class="audio-link" onclick="playAudio('Il detersivo')">🔊</button></td>
+    <td>O detergente, o sabão<br><span class="ipa">/il de.terˈsi.vo/</span><br><span class="pronuncia-guia">(Il de-ter-SÍ-vo)</span></td>
+    <td><strong>Raccogliere</strong> <button class="audio-link" onclick="playAudio('Raccogliere')">🔊</button></td>
+    <td>Recolher, Colher<br><span class="ipa">/rakˈkɔʎ.ʎe.re/</span><br><span class="pronuncia-guia">(Rak-KÓ-lhe-re)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial</h2>
+<div class="nota-gramatical">
+  <h4>💡 L'Imperativo con i Pronomi</h4>
+  <p>Quando usamos pronomes (diretos, indiretos ou combinados) com o imperativo, a posição deles muda dependendo se o comando é afirmativo ou negativo. Vamos focar na forma "tu".</p>
+  
+  <h4>1. Imperativo AFFERMATIVO + Pronomi</h4>
+  <p>Na forma afirmativa, o pronome se <strong>junta ao final do verbo</strong>, formando uma única palavra.</p>
+   <table>
+    <tr><th>Exemplo Simples</th><th>Análise</th><th>Comando + Pronome + Áudio</th></tr>
+    <tr><td>Prendi il libro!</td><td>`il libro` -> `lo`</td><td>Prendi<strong>lo</strong>! <button class="audio-link" onclick="playAudio('Prendilo!')">🔊</button> (Pegue-o!)</td></tr>
+    <tr><td>Telefona a Maria!</td><td>`a Maria` -> `le`</td><td>Telefona<strong>le</strong>! <button class="audio-link" onclick="playAudio('Telefonale!')">🔊</button> (Telefone para ela!)</td></tr>
+    <tr><td>Dai il regalo a me!</td><td>`a me` + `il regalo` -> `me lo`</td><td>Da<strong>mmelo</strong>! <button class="audio-link" onclick="playAudio('Dammelo!')">🔊</button> (Dê-o para mim!)</td></tr>
+  </table>
+   <p><strong>Regra Especial:</strong> Com os verbos <strong>dare (da'), dire (di'), fare (fa'), stare (sta'), andare (va')</strong>, que têm um imperativo curto, a primeira consoante do pronome (exceto `gli`) <strong>dobra</strong>.</p>
+   <ul>
+       <li>Fa' i compiti! -> Fa<strong>lli</strong>! (Faça-os!)</li>
+       <li>Da' la penna a me! -> Da<strong>mmi</strong> la penna! (Dê-me a caneta!)</li>
+       <li>Di' la verità a noi! -> Di<strong>cci</strong> la verità! (Diga-nos a verdade!)</li>
+   </ul>
+
+  <h4>2. Imperativo NEGATIVO + Pronomi</h4>
+  <p>Na forma negativa (<em>Non + infinito</em>), o pronome pode ir em duas posições:</p>
+  <ol>
+      <li><strong>Antes do verbo (mais comum na fala):</strong> O pronome vem antes do infinitivo.
+          <ul><li><strong>Non lo</strong> prendere! <button class="audio-link" onclick="playAudio('Non lo prendere!')">🔊</button> (Não o pegue!)</li></ul>
+      </li>
+      <li><strong>Junto ao verbo (mais enfático):</strong> O pronome se junta ao final do infinitivo, que perde o `-e` final.
+          <ul><li>Non prender<strong>lo</strong>! <button class="audio-link" onclick="playAudio('Non prenderlo!')">🔊</button> (Não o pegue!)</li></ul>
+      </li>
+  </ol>
+   <table>
+    <tr><th>Exemplo</th><th>Forma 1 (Pronome Antes) + 🔊</th><th>Forma 2 (Pronome Junto) + 🔊</th></tr>
+    <tr><td>Non toccare la torta!</td><td><strong>Non la</strong> toccare! <button class="audio-link" onclick="playAudio('Non la toccare!')">🔊</button></td><td>Non toccar<strong>la</strong>! <button class="audio-link" onclick="playAudio('Non toccarla!')">🔊</button></td></tr>
+    <tr><td>Non dire la bugia a me!</td><td><strong>Non me la</strong> dire! <button class="audio-link" onclick="playAudio('Non me la dire!')">🔊</button></td><td>Non dir<strong>mela</strong>! <button class="audio-link" onclick="playAudio('Non dirmela!')">🔊</button></td></tr>
+  </table>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. Per favore, pulisci la tua camera. <button class="audio-link" onclick="playAudio('Per favore, pulisci la tua camera.')">🔊</button></td><td><span class="ipa">/per faˈvo.re puˈliʃ.ʃi la ˈtu.a ˈka.me.ra/</span><br><span class="pronuncia-guia">(Per fa-VÔ-re, pu-LÍ-shi la TÚ-a CÁ-me-ra)</span></td><td>Por favor, limpe o seu quarto.</td></tr>
+    <tr><td>2. È piena di polvere. Puliscila bene! <button class="audio-link" onclick="playAudio('È piena di polvere. Puliscila bene!')">🔊</button></td><td><span class="ipa">/ɛ ˈpjɛ.na di ˈpol.ve.re puˈliʃ.ʃi.la ˈbɛ.ne/</span><br><span class="pronuncia-guia">(É PIÉ-na di PÓL-ve-re. Pu-LÍ-shi-la BÉ-ne!)</span></td><td>Está cheio de pó. Limpe-o bem!</td></tr>
+    <tr><td>3. Devo lavare i piatti. Puoi aiutarmi? <button class="audio-link" onclick="playAudio('Devo lavare i piatti. Puoi aiutarmi?')">🔊</button></td><td><span class="ipa">/ˈde.vo laˈva.re i ˈpjat.ti ˈpwɔi a.juˈtar.mi/</span><br><span class="pronuncia-guia">(DÊ-vo la-VÁ-re i PIÁT-ti. Puói a-iu-TÁR-mi?)</span></td><td>Tenho que lavar a louça. Pode me ajudar?</td></tr>
+    <tr><td>4. Certo. Lava tu i bicchieri, io li asciugo. <button class="audio-link" onclick="playAudio('Certo. Lava tu i bicchieri, io li asciugo.')">🔊</button></td><td><span class="ipa">/ˈtʃɛr.to ˈla.va ˈtu i bikˈkjɛ.ri ˈi.o li aʃˈʃu.ɡo/</span><br><span class="pronuncia-guia">(TCHÉR-to. LÁ-va tu i bi-QUIÉ-ri, Í-o li a-SHÚ-go)</span></td><td>Claro. Lave você os copos, eu os seco.</td></tr>
+    <tr><td>5. Prendi la scopa e spazza il pavimento. <button class="audio-link" onclick="playAudio('Prendi la scopa e spazza il pavimento.')">🔊</button></td><td><span class="ipa">/ˈprɛn.di la ˈsko.pa e ˈspat.tsa il pa.viˈmen.to/</span><br><span class="pronuncia-guia">(PRÊN-di la SCÔ-pa e SPÁ-tsa il pa-vi-MÊN-to)</span></td><td>Pegue a vassoura e varra o chão.</td></tr>
+    <tr><td>6. Non spazzare la polvere sotto il tappeto! <button class="audio-link" onclick="playAudio('Non spazzare la polvere sotto il tappeto!')">🔊</button></td><td><span class="ipa">/non spatˈtsa.re la ˈpol.ve.re ˈsot.to il tapˈpe.to/</span><br><span class="pronuncia-guia">(Non spa-TSÁ-re la PÓL-ve-re SÓT-to il tap-PÊ-to!)</span></td><td>Não varra o pó para debaixo do tapete!</td></tr>
+    <tr><td>7. C'è da fare il bucato. Metti i vestiti bianchi in lavatrice. <button class="audio-link" onclick="playAudio('C\'è da fare il bucato. Metti i vestiti bianchi in lavatrice.')">🔊</button></td><td><span class="ipa">/tʃɛ da ˈfa.re il buˈka.to ˈmet.ti i veˈsti.ti ˈbjaŋ.ki in la.vaˈtri.tʃe/</span><br><span class="pronuncia-guia">(Tché da FÁ-re il bu-CÁ-to. MÉT-ti i ves-TÍ-ti BIÁN-qui in la-va-TRÍ-tche)</span></td><td>Tem que lavar roupa. Coloque as roupas brancas na máquina de lavar.</td></tr>
+    <tr><td>8. E non metterci i colorati! <button class="audio-link" onclick="playAudio('E non metterci i colorati!')">🔊</button></td><td><span class="ipa">/e non ˈmet.ter.tʃi i ko.loˈra.ti/</span><br><span class="pronuncia-guia">(E non mét-TER-tchi i co-lo-RÁ-ti!)</span></td><td>E não coloque as coloridas lá!</td></tr>
+    <tr><td>9. Dammi quel detersivo, per favore. <button class="audio-link" onclick="playAudio('Dammi quel detersivo, per favore.')">🔊</button></td><td><span class="ipa">/ˈdam.mi kwel de.terˈsi.vo per faˈvo.re/</span><br><span class="pronuncia-guia">(DÁM-mi quél de-ter-SÍ-vo, per fa-VÔ-re)</span></td><td>Dê-me esse detergente, por favor.</td></tr>
+    <tr><td>10. Dopo, stendi i panni fuori. <button class="audio-link" onclick="playAudio('Dopo, stendi i panni fuori.')">🔊</button></td><td><span class="ipa">/ˈdɔ.po ˈstɛn.di i ˈpan.ni ˈfwɔ.ri/</span><br><span class="pronuncia-guia">(DÔ-po, STÊN-di i PÁN-ni FUÓ-ri)</span></td><td>Depois, estenda as roupas lá fora.</td></tr>
+    <tr><td>11. Fa' il letto prima di uscire. <button class="audio-link" onclick="playAudio('Fa\' il letto prima di uscire.')">🔊</button></td><td><span class="ipa">/fa il ˈlɛt.to ˈpri.ma di uʃˈʃi.re/</span><br><span class="pronuncia-guia">(Fá il LÉT-to PRÍ-ma di u-SHÍ-re)</span></td><td>Faça a cama antes de sair.</td></tr>
+    <tr><td>12. E non lasciarlo in disordine! <button class="audio-link" onclick="playAudio('E non lasciarlo in disordine!')">🔊</button></td><td><span class="ipa">/e non laʃˈʃar.lo in diˈzor.di.ne/</span><br><span class="pronuncia-guia">(E non la-SHÁR-lo in di-ZÓR-di-ne!)</span></td><td>E não o deixe bagunçado!</td></tr>
+    <tr><td>13. C'è da buttare la spazzatura. <button class="audio-link" onclick="playAudio('C\'è da buttare la spazzatura.')">🔊</button></td><td><span class="ipa">/tʃɛ da butˈta.re la spat.tsaˈtu.ra/</span><br><span class="pronuncia-guia">(Tché da but-TÁ-re la spa-tsa-TÚ-ra)</span></td><td>Tem que jogar o lixo fora.</td></tr>
+    <tr><td>14. Buttala tu, per piacere. <button class="audio-link" onclick="playAudio('Buttala tu, per piacere.')">🔊</button></td><td><span class="ipa">/ˈbut.ta.la ˈtu per pjaˈtʃe.re/</span><br><span class="pronuncia-guia">(BÚT-ta-la tu, per pia-TCHÊ-re)</span></td><td>Jogue-o você, por favor.</td></tr>
+    <tr><td>15. Innaffia le piante sul balcone. <button class="audio-link" onclick="playAudio('Innaffia le piante sul balcone.')">🔊</button></td><td><span class="ipa">/inˈnaf.fja le ˈpjan.te sul balˈko.ne/</span><br><span class="pronuncia-guia">(In-NÁF-fia le PIÁN-te sul bal-CÔ-ne)</span></td><td>Regue as plantas na varanda.</td></tr>
+    <tr><td>16. E togli le foglie secche. <button class="audio-link" onclick="playAudio('E togli le foglie secche.')">🔊</button></td><td><span class="ipa">/e ˈtɔʎ.ʎi le ˈfɔʎ.ʎe ˈsek.ke/</span><br><span class="pronuncia-guia">(E TÓ-lhi le FÓ-lhe SÉK-ke)</span></td><td>E tire as folhas secas.</td></tr>
+    <tr><td>17. Usa i guanti per non sporcarti le mani. <button class="audio-link" onclick="playAudio('Usa i guanti per non sporcarti le mani.')">🔊</button></td><td><span class="ipa">/ˈu.za i ˈɡwan.ti per non sporˈkar.ti le ˈma.ni/</span><br><span class="pronuncia-guia">(Ú-za i GUÁN-ti per non spor-CÁR-ti le MÁ-ni)</span></td><td>Use as luvas para não sujar as mãos.</td></tr>
+    <tr><td>18. Se hai tempo, passa l'aspirapolvere. <button class="audio-link" onclick="playAudio('Se hai tempo, passa l\'aspirapolvere.')">🔊</button></td><td><span class="ipa">/se ˈai ˈtɛm.po ˈpas.sa la.spi.raˈpol.ve.re/</span><br><span class="pronuncia-guia">(Se ái TÊM-po, PÁS-sa las-pi-ra-PÓL-ve-re)</span></td><td>Se tiver tempo, passe o aspirador de pó.</td></tr>
+    <tr><td>19. E non dimenticarti di pulire anche sotto il divano! <button class="audio-link" onclick="playAudio('E non dimenticarti di pulire anche sotto il divano!')">🔊</button></td><td><span class="ipa">/e non di.men.tiˈkar.ti di puˈli.re ˈaŋ.ke ˈsot.to il diˈva.no/</span><br><span class="pronuncia-guia">(E non di-men-ti-CÁR-ti di pu-LÍ-re ÁN-ke SÓT-to il di-VÁ-no!)</span></td><td>E não se esqueça de limpar debaixo do sofá também!</td></tr>
+    <tr><td>20. Dimmi se hai bisogno di aiuto. <button class="audio-link" onclick="playAudio('Dimmi se hai bisogno di aiuto.')">🔊</button></td><td><span class="ipa">/ˈdim.mi se ˈai biˈzoɲ.ɲo di aˈju.to/</span><br><span class="pronuncia-guia">(DÍM-mi se ái bi-ZÔ-nho di a-IÚ-to)</span></td><td>Diga-me se você precisa de ajuda.</td></tr>
+    <tr><td>21. Sì, dammi una mano con questi vasi. <button class="audio-link" onclick="playAudio('Sì, dammi una mano con questi vasi.')">🔊</button></td><td><span class="ipa">/ˈsi ˈdam.mi ˈu.na ˈma.no kon ˈkwe.sti ˈva.zi/</span><br><span class="pronuncia-guia">(Sì, DÁM-mi Ú-na MÁ-no con QUÊS-ti VÁ-zi)</span></td><td>Sim, dê-me uma mão com estes vasos.</td></tr>
+    <tr><td>22. Sono troppo pesanti per me. <button class="audio-link" onclick="playAudio('Sono troppo pesanti per me.')">🔊</button></td><td><span class="ipa">/ˈso.no ˈtrɔp.po peˈzan.ti per me/</span><br><span class="pronuncia-guia">(SÔ-no TRÓP-po pe-ZÁN-ti per mé)</span></td><td>Eles são pesados demais para mim.</td></tr>
+    <tr><td>23. Va' a prendere gli attrezzi in garage. <button class="audio-link" onclick="playAudio('Va\' a prendere gli attrezzi in garage.')">🔊</button></td><td><span class="ipa">/va a ˈprɛn.de.re ʎi atˈtret.tsi in ɡaˈraʒ/</span><br><span class="pronuncia-guia">(Vá a PRÊN-de-re lhi at-TRÉT-tsi in ga-RÁJ)</span></td><td>Vá pegar as ferramentas na garagem.</td></tr>
+    <tr><td>24. E portami anche il rastrello. <button class="audio-link" onclick="playAudio('E portami anche il rastrello.')">🔊</button></td><td><span class="ipa">/e ˈpɔr.ta.mi ˈaŋ.ke il raˈstrɛl.lo/</span><br><span class="pronuncia-guia">(E PÓR-ta-mi ÁN-ke il ras-TRÉL-lo)</span></td><td>E me traga também o ancinho.</td></tr>
+    <tr><td>25. Ricordati di chiudere la porta. <button class="audio-link" onclick="playAudio('Ricordati di chiudere la porta.')">🔊</button></td><td><span class="ipa">/riˈkɔr.da.ti di ˈkju.de.re la ˈpɔr.ta/</span><br><span class="pronuncia-guia">(Ri-CÓR-da-ti di QUIÚ-de-re la PÓR-ta)</span></td><td>Lembre-se de fechar a porta.</td></tr>
+    <tr><td>26. Devi tagliare l'erba. Fallo oggi, per favore. <button class="audio-link" onclick="playAudio('Devi tagliare l\'erba. Fallo oggi, per favore.')">🔊</button></td><td><span class="ipa">/ˈde.vi taʎˈʎa.re ˈlɛr.ba ˈfal.lo ˈɔd.dʒi per faˈvo.re/</span><br><span class="pronuncia-guia">(DÊ-vi ta-LHIÁ-re LÉR-ba. FÁL-lo Ó-dji, per fa-VÔ-re)</span></td><td>Você tem que cortar a grama. Faça-o hoje, por favor.</td></tr>
+    <tr><td>27. Ma non tagliarla troppo corta! <button class="audio-link" onclick="playAudio('Ma non tagliarla troppo corta!')">🔊</button></td><td><span class="ipa">/ma non taʎˈʎar.la ˈtrɔp.po ˈkor.ta/</span><br><span class="pronuncia-guia">(Ma non ta-LHIÁR-la TRÓP-po CÓR-ta!)</span></td><td>Mas não a corte muito curta!</td></tr>
+    <tr><td>28. Stasera abbiamo ospiti, puliamo tutto bene. <button class="audio-link" onclick="playAudio('Stasera abbiamo ospiti, puliamo tutto bene.')">🔊</button></td><td><span class="ipa">/staˈse.ra abˈbja.mo ˈɔ.spi.ti puˈlja.mo ˈtut.to ˈbɛ.ne/</span><br><span class="pronuncia-guia">(Sta-SÊ-ra ab-BIÁ-mo ÓS-pi-ti, pu-LIÁ-mo TÚT-to BÉ-ne)</span></td><td>Esta noite temos convidados, vamos limpar tudo bem.</td></tr>
+    <tr><td>29. Sistema i tuoi libri sulla libreria. <button class="audio-link" onclick="playAudio('Sistema i tuoi libri sulla libreria.')">🔊</button></td><td><span class="ipa">/siˈstɛ.ma i ˈtwɔ.i ˈli.bri ˈsul.la li.breˈri.a/</span><br><span class="pronuncia-guia">(Sis-TÉ-ma i tuói LÍ-bri SÚL-la li-bre-RÍ-a)</span></td><td>Arrume seus livros na estante.</td></tr>
+    <tr><td>30. E non lasciarli sul divano. <button class="audio-link" onclick="playAudio('E non lasciarli sul divano.')">🔊</button></td><td><span class="ipa">/e non laʃˈʃar.li sul diˈva.no/</span><br><span class="pronuncia-guia">(E non la-SHÁR-li sul di-VÁ-no)</span></td><td>E não os deixe no sofá.</td></tr>
+    <tr><td>31. C'è una camicia da stirare. Stirala tu? <button class="audio-link" onclick="playAudio('C\'è una camicia da stirare. Stirala tu?')">🔊</button></td><td><span class="ipa">/tʃɛ ˈu.na kaˈmi.tʃa da stiˈra.re ˈsti.ra.la ˈtu/</span><br><span class="pronuncia-guia">(Tché Ú-na ca-MÍ-tcha da sti-RÁ-re. STÍ-ra-la tu?)</span></td><td>Tem uma camisa para passar. Você a passa?</td></tr>
+    <tr><td>32. Va bene, ma dopo fammi un caffè. <button class="audio-link" onclick="playAudio('Va bene, ma dopo fammi un caffè.')">🔊</button></td><td><span class="ipa">/va ˈbɛ.ne ma ˈdɔ.po ˈfam.mi un kafˈfɛ/</span><br><span class="pronuncia-guia">(Va BÉ-ne, ma DÔ-po FÁM-mi un caf-FÉ)</span></td><td>Ok, mas depois me faça um café.</td></tr>
+    <tr><td>33. Dai, finisci il tuo lavoro! <button class="audio-link" onclick="playAudio('Dai, finisci il tuo lavoro!')">🔊</button></td><td><span class="ipa">/ˈdai fiˈniʃ.ʃi il ˈtu.o laˈvo.ro/</span><br><span class="pronuncia-guia">(Dái, fi-NÍ-shi il TÚ-o la-VÔ-ro!)</span></td><td>Vamos, termine seu trabalho!</td></tr>
+    <tr><td>34. E non ti distrarre. <button class="audio-link" onclick="playAudio('E non ti distrarre.')">🔊</button></td><td><span class="ipa">/e non ti diˈstrar.re/</span><br><span class="pronuncia-guia">(E non ti dis-TRÁR-re)</span></td><td>E não se distraia.</td></tr>
+    <tr><td>35. Le rose sono bellissime. Raccogline qualcuna. <button class="audio-link" onclick="playAudio('Le rose sono bellissime. Raccogline qualcuna.')">🔊</button></td><td><span class="ipa">/le ˈrɔ.ze ˈso.no belˈlis.si.me rak.kɔʎˈʎi.ne kwalˈku.na/</span><br><span class="pronuncia-guia">(Le RÓ-ze SÔ-no bel-LÍS-si-me. Rak-kó-LHI-ne qual-CÚ-na)</span></td><td>As rosas são belíssimas. Colha algumas.</td></tr>
+    <tr><td>36. Mettile in un vaso con dell'acqua. <button class="audio-link" onclick="playAudio('Mettile in un vaso con dell\'acqua.')">🔊</button></td><td><span class="ipa">/ˈmet.ti.le in un ˈva.zo kon delˈlak.kwa/</span><br><span class="pronuncia-guia">(MÉT-ti-le in um VÁ-zo con del-LÁK-qua)</span></td><td>Coloque-as em um vaso com água.</td></tr>
+    <tr><td>37. Devi potare la siepe. Fallo con questi attrezzi. <button class="audio-link" onclick="playAudio('Devi potare la siepe. Fallo con questi attrezzi.')">🔊</button></td><td><span class="ipa">/ˈde.vi poˈta.re la ˈsjɛ.pe ˈfal.lo kon ˈkwe.sti atˈtret.tsi/</span><br><span class="pronuncia-guia">(DÊ-vi po-TÁ-re la SIÉ-pe. FÁL-lo con QUÊS-ti at-TRÉT-tsi)</span></td><td>Você tem que podar a cerca viva. Faça-o com estas ferramentas.</td></tr>
+    <tr><td>38. E dopo, riponili al loro posto. <button class="audio-link" onclick="playAudio('E dopo, riponili al loro posto.')">🔊</button></td><td><span class="ipa">/e ˈdɔ.po riˈpo.ni.li al ˈlo.ro ˈpɔ.sto/</span><br><span class="pronuncia-guia">(E DÔ-po, ri-PÔ-ni-li al LÔ-ro PÓS-to)</span></td><td>E depois, coloque-as de volta no lugar delas.</td></tr>
+    <tr><td>39. Se non hai voglia di cucinare, non farlo. <button class="audio-link" onclick="playAudio('Se non hai voglia di cucinare, non farlo.')">🔊</button></td><td><span class="ipa">/se non ˈai ˈvɔʎ.ʎa di ku.tʃiˈna.re non ˈfar.lo/</span><br><span class="pronuncia-guia">(Se non ái VÓ-lha di cu-tchi-NÁ-re, non FÁR-lo)</span></td><td>Se você não está com vontade de cozinhar, não o faça.</td></tr>
+    <tr><td>40. Ordiniamo una pizza! <button class="audio-link" onclick="playAudio('Ordiniamo una pizza!')">🔊</button></td><td><span class="ipa">/or.diˈnja.mo ˈu.na ˈpit.tsa/</span><br><span class="pronuncia-guia">(Or-di-NIÁ-mo Ú-na PÍT-tsa!)</span></td><td>Vamos pedir uma pizza!</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: Il Pollice Verde degli Italiani</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+Molti italiani hanno una vera passione per il giardinaggio, un hobby conosciuto come avere "il pollice verde". Anche chi vive in un appartamento in città, senza un vero giardino, trova il modo di coltivare questa passione. I balconi e i terrazzi italiani sono famosi in tutto il mondo per essere pieni di fiori colorati, soprattutto gerani, e piante aromatiche come il basilico, il rosmarino e la salvia. Per un italiano, avere piante fresche a portata di mano per cucinare è quasi un obbligo. Curare le piante è un'attività quotidiana: "Ricordati di innaffiare i fiori!", dice spesso una mamma al figlio. Nelle zone rurali, quasi ogni casa ha un "orto", una piccola horta dove si coltivano verdure e ortaggi per il consumo della famiglia. Questa tradizione dimostra un legame profondo con la terra e con il cibo genuino, un aspetto centrale della cultura italiana.
+</p>
+<p><strong>Pergunta:</strong> O que é comum encontrar nos balcões dos apartamentos italianos?</p>
+<ol type="A">
+  <li>Piccoli attrezzi da palestra per fare ginnastica.</li>
+  <li>Mobili da ufficio per lavorare da casa.</li>
+  <li>Fiori colorati e piante aromatiche per cucinare.</li>
+</ol>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Una o verbo ao pronome na forma correta do imperativo (tu): (dire + mi) _________ la verità!</li>
+    <li>Transforme o comando em negativo (tu), com o pronome antes do verbo: "Portami il libro!" -> Non _________ il libro!</li>
+    <li>Una o verbo ao pronome na forma correta do imperativo (tu): (fare + lo) _________ subito!</li>
+    <li>Traduza para o italiano usando o imperativo e o pronome combinado: "Dê-o para mim!" (o livro)</li>
+    <li>Una o verbo ao pronome na forma correta do imperativo (tu): (andare + ci) _________ insieme!</li>
+    <li>Transforme o comando em negativo (tu), com o pronome junto ao verbo: "Non comprarla!" -> Non _________!</li>
+    <li>Traduza para o italiano: "Não nos diga uma mentira!"</li>
+    <li>Una o verbo ao pronome na forma correta do imperativo (tu): (dare + le) _________ una mano! (le = a lei)</li>
+    <li>Transforme o comando em afirmativo: "Non parlarmi!" -> _________!</li>
+    <li>Traduza para o italiano: "Explique-o para nós!" (o problema)</li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: Raddoppiamento Fonosintattico</h4>
+  <p>Você já notou que, ao juntar o pronome a um imperativo curto como `da'`, a consoante do pronome dobra? (es: da' + mi -> da<strong>mm</strong>i). Isso é um exemplo de um fenômeno chamado "raddoppiamento fonosintattico" (duplicação fonossintática).</p>
+  <p>Acontece quando uma palavra que termina em vogal acentuada (ou uma palavra monossilábica forte como `fa'`, `da'`, `sta'`, `va'`) é seguida por outra palavra. A consoante inicial da segunda palavra é pronunciada como se fosse dupla.</p>
+  <ul>
+    <li>a + <strong>c</strong>asa -> si pronuncia "a<strong>cc</strong>asa"</li>
+    <li>città + <strong>b</strong>ella -> si pronuncia "città<strong>bb</strong>ella"</li>
+    <li>fa' + <strong>p</strong>resto -> si pronuncia "fa<strong>pp</strong>resto"</li>
+  </ul>
+   <p>Você não precisa escrever essa duplicação (exceto com os pronomes no imperativo), mas tentar pronunciá-la fará seu italiano soar muito mais autêntico e fluente. Preste atenção a isso quando ouvir italianos falando!</p>
+</div>
+
+<!-- Expressões culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>Fare le Pulizie di Primavera</h4>
+  <p>Na Itália, existe uma forte tradição chamada "le pulizie di primavera" (a limpeza de primavera). Quando o inverno acaba e os primeiros dias quentes chegam, é costume fazer uma limpeza profunda e geral em toda a casa. Não é uma simples faxina semanal. Abrem-se todas as janelas para "cambiare l'aria", lavam-se cortinas e cobertores, limpam-se armários e cantos esquecidos durante o inverno. É um ritual que simboliza a renovação, a preparação da casa para a nova estação e a eliminação do "velho" para dar espaço ao "novo". É um conceito que vai além da limpeza física, representando um novo começo.</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>O <strong>Imperativo com Pronomes</strong> é usado para dar instruções diretas envolvendo objetos ou pessoas.</li>
+  <li>No <strong>Imperativo Afirmativo (tu)</strong>, o pronome se junta ao final do verbo (ex: <em>Prendi<strong>lo</strong>!, Parla<strong>mi</strong>!, Fa<strong>mmelo</strong>!</em>).</li>
+  <li>A consoante do pronome dobra com os imperativos curtos <strong>da', di', fa', sta', va'</strong> (ex: <em>da<strong>mm</strong>i, fa<strong>ll</strong>o</em>).</li>
+  <li>No <strong>Imperativo Negativo (tu)</strong>, o pronome pode vir antes (<em><strong>non lo</strong> fare</em>) ou junto ao infinitivo (<em>non far<strong>lo</strong></em>).</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Dê 3 instruções a um amigo que está te ajudando a arrumar a casa. Uma deve ser afirmativa com um pronome direto, uma afirmativa com um pronome indireto, e uma negativa com um pronome combinado. Exemplo: <em>"Prendi quella scatola e portala di là. Poi, dammi una mano con questo mobile. E non dirlo a Marco, è una sorpresa!"</em>. <em>Buon lavoro!</em></p>
+
+<!-- Gabarito -->
+<h2>12. Gabarito 📝</h2>
+<div class="gabarito-section">
+  <h4>Seção 5: Texto para Análise</h4>
+  <p>Resposta correta: <strong>C</strong> (Fiori colorati e piante aromatiche per cucinare.)</p>
+  <h4>Seção 6: Exercícios de Fixação</h4>
+  <ol>
+    <li>Dimmi</li>
+    <li>Non portarmi / Non mi portare</li>
+    <li>Fallo</li>
+    <li>Dammelo!</li>
+    <li>Andiamoci</li>
+    <li>comprarla</li>
+    <li>Non dirci una bugia! / Non ce la dire!</li>
+    <li>Dalle</li>
+    <li>Parlami!</li>
+    <li>Spiegacelo!</li>
+  </ol>
+</div>
+
+<script>
+    function playAudio(text) {
+        if ('speechSynthesis' in window) {
+            // Cancelar qualquer áudio que esteja tocando
+            window.speechSynthesis.cancel();
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'it-IT'; // Define o idioma para Italiano
+            utterance.rate = 0.9; // Velocidade um pouco mais lenta para melhor compreensão
+            
+            window.speechSynthesis.speak(utterance);
+        } else {
+            alert("Desculpe, seu navegador não suporta a funcionalidade de áudio nativa.");
+        }
+    }
+</script>
+
+</body>
+</html>
